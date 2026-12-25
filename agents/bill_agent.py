@@ -1,53 +1,39 @@
+from decimal import Decimal, ROUND_HALF_UP
+
+TWO_PLACES = Decimal("0.01")
+
+
+def _round_money(value):
+    return Decimal(str(value)).quantize(TWO_PLACES, rounding=ROUND_HALF_UP)
+
+
 def bill_agent(state):
+    ticket_total = sum(
+        (Decimal(str(seat["price"])) for seat in state.get("seats", [])),
+        Decimal("0.00"),
+    ).quantize(TWO_PLACES, rounding=ROUND_HALF_UP)
 
-    ticket_total = 0
+    food_total = sum(
+        (Decimal(str(item["price"])) for item in state.get("food", [])),
+        Decimal("0.00"),
+    ).quantize(TWO_PLACES, rounding=ROUND_HALF_UP)
 
-    for seat in state["seats"]:
-        ticket_total += float(
-            seat["price"]
-        )
+    subtotal = (ticket_total + food_total).quantize(TWO_PLACES, rounding=ROUND_HALF_UP)
 
-    food_total = 0
+    offer = state.get("offer") or {}
+    discount = Decimal("0.00")
+    if offer:
+        discount_percent = Decimal(str(offer.get("discount_percent", 0)))
+        discount = _round_money(subtotal * discount_percent / Decimal("100"))
 
-    for item in state["food"]:
-        food_total += float(
-            item["price"]
-        )
-
-    subtotal = (
-        ticket_total +
-        food_total
-    )
-
-    discount = 0
-
-    if state["offer"]:
-
-        discount = (
-            subtotal *
-            state["offer"][
-                "discount_percent"
-            ]
-        ) / 100
-
-    final = subtotal - discount
+    final_amount = (subtotal - discount).quantize(TWO_PLACES, rounding=ROUND_HALF_UP)
 
     state["bill"] = {
-
-        "ticket_total":
-        ticket_total,
-
-        "food_total":
-        food_total,
-
-        "subtotal":
-        subtotal,
-
-        "discount":
-        discount,
-
-        "final_amount":
-        final
+        "ticket_total": float(ticket_total),
+        "food_total": float(food_total),
+        "subtotal": float(subtotal),
+        "discount": float(discount),
+        "final_amount": float(final_amount),
     }
 
     return state

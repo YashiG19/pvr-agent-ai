@@ -119,6 +119,66 @@
             "rating": "A",
             "release_date": "2026-07-16",
             "status": "Now Showing"
+        },
+        {
+            "movie_id": 13,
+            "title": "Dune: Messiah",
+            "language": "English",
+            "genre": "Sci-Fi",
+            "duration": 165,
+            "rating": "UA",
+            "release_date": "2026-12-18",
+            "status": "Now Showing"
+        },
+        {
+            "movie_id": 14,
+            "title": "Interstellar (Re-Release)",
+            "language": "English",
+            "genre": "Sci-Fi/Drama",
+            "duration": 169,
+            "rating": "UA",
+            "release_date": "2026-12-20",
+            "status": "Now Showing"
+        },
+        {
+            "movie_id": 15,
+            "title": "Stree 3",
+            "language": "Hindi",
+            "genre": "Comedy/Horror",
+            "duration": 152,
+            "rating": "UA",
+            "release_date": "2026-12-19",
+            "status": "Now Showing"
+        },
+        {
+            "movie_id": 16,
+            "title": "Kantara: Chapter 1",
+            "language": "Kannada",
+            "genre": "Action/Thriller",
+            "duration": 158,
+            "rating": "UA",
+            "release_date": "2026-12-15",
+            "status": "Now Showing"
+        },
+        {
+            "movie_id": 17,
+            "title": "Spider-Man: Brand New Day",
+            "language": "English",
+            "genre": "Action/Sci-Fi",
+            "duration": 148,
+            "rating": "UA",
+            "release_date": "2027-01-22",
+            "status": "Coming Soon"
+        },
+        {
+            "movie_id": 18,
+            "title": "Avengers: Secret Wars",
+            "language": "English",
+            "genre": "Action/Sci-Fi",
+            "duration": 180,
+            "rating": "UA",
+            "release_date": "2027-02-12",
+            "status": "Coming Soon"
         }
     ]
 }

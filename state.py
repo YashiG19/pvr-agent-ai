@@ -10,4 +10,5 @@ class PVRState(TypedDict):
     offer: dict
     bill: dict
     booking: dict
+    payment: dict
     message: str

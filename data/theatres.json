@@ -23,6 +23,54 @@
             "theatre_name": "Cinepolis Gardens Galleria",
             "city": "Noida",
             "address": "Gardens Galleria Mall"
+        },
+        {
+            "theatre_id": 5,
+            "theatre_name": "PVR ICON Phoenix Palladium",
+            "city": "Mumbai",
+            "address": "Phoenix Palladium, Lower Parel"
+        },
+        {
+            "theatre_id": 6,
+            "theatre_name": "INOX Megaplex Mall of Asia",
+            "city": "Bangalore",
+            "address": "Mall of Asia, Hebbal"
+        },
+        {
+            "theatre_id": 7,
+            "theatre_name": "Cinepolis Nexus Hyderabad",
+            "city": "Hyderabad",
+            "address": "Nexus Hyderabad Mall, Kukatpally"
+        },
+        {
+            "theatre_id": 8,
+            "theatre_name": "PVR Director's Cut Ambience",
+            "city": "Gurugram",
+            "address": "Ambience Mall, NH-8"
+        },
+        {
+            "theatre_id": 9,
+            "theatre_name": "INOX South City Mall",
+            "city": "Kolkata",
+            "address": "South City Mall, Prince Anwar Shah Rd"
+        },
+        {
+            "theatre_id": 10,
+            "theatre_name": "PVR Pavilion Mall",
+            "city": "Pune",
+            "address": "The Pavilion, Senapati Bapat Rd"
+        },
+        {
+            "theatre_id": 11,
+            "theatre_name": "PVR World Trade Park",
+            "city": "Jaipur",
+            "address": "World Trade Park, Malviya Nagar"
+        },
+        {
+            "theatre_id": 12,
+            "theatre_name": "SPI Luxe Cinemas",
+            "city": "Chennai",
+            "address": "Phoenix Marketcity, Velachery"
         }
     ]
 }

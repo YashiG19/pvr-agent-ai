@@ -35,6 +35,78 @@
             "theatre_id": 4,
             "screen_name": "Screen 1",
             "total_seats": 180
+        },
+        {
+            "screen_id": 7,
+            "theatre_id": 5,
+            "screen_name": "Screen 1",
+            "total_seats": 150
+        },
+        {
+            "screen_id": 8,
+            "theatre_id": 5,
+            "screen_name": "Screen 2",
+            "total_seats": 120
+        },
+        {
+            "screen_id": 9,
+            "theatre_id": 6,
+            "screen_name": "Screen 1",
+            "total_seats": 160
+        },
+        {
+            "screen_id": 10,
+            "theatre_id": 6,
+            "screen_name": "Screen 2",
+            "total_seats": 130
+        },
+        {
+            "screen_id": 11,
+            "theatre_id": 7,
+            "screen_name": "Screen 1",
+            "total_seats": 150
+        },
+        {
+            "screen_id": 12,
+            "theatre_id": 7,
+            "screen_name": "Screen 2",
+            "total_seats": 120
+        },
+        {
+            "screen_id": 13,
+            "theatre_id": 8,
+            "screen_name": "Screen 1",
+            "total_seats": 140
+        },
+        {
+            "screen_id": 14,
+            "theatre_id": 9,
+            "screen_name": "Screen 1",
+            "total_seats": 160
+        },
+        {
+            "screen_id": 15,
+            "theatre_id": 10,
+            "screen_name": "Screen 1",
+            "total_seats": 140
+        },
+        {
+            "screen_id": 16,
+            "theatre_id": 11,
+            "screen_name": "Screen 1",
+            "total_seats": 130
+        },
+        {
+            "screen_id": 17,
+            "theatre_id": 12,
+            "screen_name": "Screen 1",
+            "total_seats": 150
+        },
+        {
+            "screen_id": 18,
+            "theatre_id": 8,
+            "screen_name": "Screen 2",
+            "total_seats": 100
         }
     ]
 }
