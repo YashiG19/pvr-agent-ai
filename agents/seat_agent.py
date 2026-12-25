@@ -1,3 +1,4 @@
+from utils.cinema_tools import suggest_best_seats
 from utils.loader import load_json
 
 PREFERRED_SEAT_ORDER = ["Silver", "Gold", "Platinum", "Recliner"]
@@ -104,8 +105,23 @@ def seat_agent(state):
 
     while len(selected_seats) < tickets:
         seat_input = input(
-            f"\nEnter {tickets} comma-separated seat number(s) (e.g. A1, B2): "
+            f"\nEnter {tickets} comma-separated seat number(s) (e.g. A1, B2) or 'auto' for best adjacent seats: "
         ).strip()
+
+        if seat_input.lower() == "auto":
+            suggestion = suggest_best_seats(
+                show_id=show_id,
+                count=tickets,
+                preferred_type=preferred_type or None,
+                booked_seat_ids=booked_seat_ids,
+            )
+            if suggestion["seats"]:
+                selected_seats = suggestion["seats"]
+                print(f"✨ Auto-picked: {', '.join(s['seat_number'] for s in selected_seats)} — {suggestion['reason']}")
+                continue
+            print(f"❌ Could not auto-pick: {suggestion['reason']}")
+            continue
+
         seat_tokens = [s.strip().lower() for s in seat_input.split(",") if s.strip()]
 
         if len(seat_tokens) != tickets:

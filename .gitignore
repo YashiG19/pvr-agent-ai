@@ -6,3 +6,5 @@ __pycache__/
 *.pyc
 *.tmp
 .tmp_*.json
+tickets/*.html
+data/*.db

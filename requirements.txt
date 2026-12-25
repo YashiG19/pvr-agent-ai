@@ -1,0 +1,8 @@
+langgraph>=0.2.0
+langchain-core>=0.3.0
+python-dotenv>=1.0.0
+mysql-connector-python>=8.0.0
+openai>=1.0.0
+
+# Optional: real PNG QR codes in HTML e-tickets
+# qrcode[pil]>=7.4.2

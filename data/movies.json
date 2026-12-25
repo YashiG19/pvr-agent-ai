@@ -8,7 +8,16 @@
             "duration": 170,
             "rating": "UA",
             "release_date": "2026-07-01",
-            "status": "Now Showing"
+            "status": "Now Showing",
+            "synopsis": "Ethan Hunt faces an AI threat in a globe-trotting espionage showdown packed with practical stunts.",
+            "tags": [
+                "action",
+                "spy",
+                "thriller",
+                "imax",
+                "blockbuster",
+                "english"
+            ]
         },
         {
             "movie_id": 2,
@@ -18,7 +27,16 @@
             "duration": 145,
             "rating": "UA",
             "release_date": "2026-07-05",
-            "status": "Now Showing"
+            "status": "Now Showing",
+            "synopsis": "A hopeful reboot following Clark Kent as he balances humanity and heroism against global crises.",
+            "tags": [
+                "superhero",
+                "action",
+                "family",
+                "sci-fi",
+                "hope",
+                "english"
+            ]
         },
         {
             "movie_id": 3,
@@ -28,7 +46,16 @@
             "duration": 155,
             "rating": "UA",
             "release_date": "2026-07-10",
-            "status": "Now Showing"
+            "status": "Now Showing",
+            "synopsis": "A new expedition enters uncharted dinosaur territory to secure life-saving genetic samples.",
+            "tags": [
+                "adventure",
+                "dinosaurs",
+                "action",
+                "thriller",
+                "family",
+                "english"
+            ]
         },
         {
             "movie_id": 4,
@@ -38,7 +65,16 @@
             "duration": 160,
             "rating": "UA",
             "release_date": "2026-07-11",
-            "status": "Now Showing"
+            "status": "Now Showing",
+            "synopsis": "An emotional musical romance tracing two dreamers finding love across heartbreak and fame.",
+            "tags": [
+                "romance",
+                "musical",
+                "drama",
+                "emotional",
+                "hindi",
+                "couple"
+            ]
         },
         {
             "movie_id": 5,
@@ -48,7 +84,16 @@
             "duration": 140,
             "rating": "U",
             "release_date": "2026-07-12",
-            "status": "Now Showing"
+            "status": "Now Showing",
+            "synopsis": "A grand animated epic retelling the mythological saga of devotion, courage, and dharma.",
+            "tags": [
+                "animation",
+                "mythology",
+                "family",
+                "kids",
+                "devotional",
+                "hindi"
+            ]
         },
         {
             "movie_id": 6,
@@ -58,7 +103,16 @@
             "duration": 150,
             "rating": "UA",
             "release_date": "2026-07-14",
-            "status": "Now Showing"
+            "status": "Now Showing",
+            "synopsis": "Marvel's First Family enters a retro-futuristic world to defend Earth from a cosmic devourer.",
+            "tags": [
+                "superhero",
+                "sci-fi",
+                "space",
+                "adventure",
+                "family",
+                "english"
+            ]
         },
         {
             "movie_id": 7,
@@ -68,7 +122,15 @@
             "duration": 175,
             "rating": "UA",
             "release_date": "2026-07-10",
-            "status": "Now Showing"
+            "status": "Now Showing",
+            "synopsis": "Pushpa Raj returns to defend his syndicate empire in a high-voltage mass action spectacle.",
+            "tags": [
+                "action",
+                "mass",
+                "drama",
+                "intense",
+                "hindi"
+            ]
         },
         {
             "movie_id": 8,
@@ -78,7 +140,15 @@
             "duration": 155,
             "rating": "UA",
             "release_date": "2026-07-08",
-            "status": "Now Showing"
+            "status": "Now Showing",
+            "synopsis": "Bajirao Singham unites an elite cop squad in a nationwide battle against a dangerous cartel.",
+            "tags": [
+                "action",
+                "cop",
+                "masala",
+                "thriller",
+                "hindi"
+            ]
         },
         {
             "movie_id": 9,
@@ -88,7 +158,16 @@
             "duration": 148,
             "rating": "UA",
             "release_date": "2026-07-12",
-            "status": "Now Showing"
+            "status": "Now Showing",
+            "synopsis": "Rooh Baba returns to a haunted mansion mixing slapstick comedy with supernatural mysteries.",
+            "tags": [
+                "comedy",
+                "horror",
+                "funny",
+                "light",
+                "family",
+                "hindi"
+            ]
         },
         {
             "movie_id": 10,
@@ -98,7 +177,15 @@
             "duration": 160,
             "rating": "UA",
             "release_date": "2026-07-15",
-            "status": "Now Showing"
+            "status": "Now Showing",
+            "synopsis": "Kabir takes on a rogue shadow operative in a sleek spy action thriller across continents.",
+            "tags": [
+                "action",
+                "spy",
+                "thriller",
+                "stylish",
+                "hindi"
+            ]
         },
         {
             "movie_id": 11,
@@ -108,7 +195,17 @@
             "duration": 180,
             "rating": "UA",
             "release_date": "2026-07-14",
-            "status": "Now Showing"
+            "status": "Now Showing",
+            "synopsis": "Jake Sully and Neytiri confront a fierce volcanic Na'vi clan threatening Pandora's fragile balance.",
+            "tags": [
+                "sci-fi",
+                "fantasy",
+                "visual",
+                "imax",
+                "3d",
+                "adventure",
+                "english"
+            ]
         },
         {
             "movie_id": 12,
@@ -118,7 +215,16 @@
             "duration": 135,
             "rating": "A",
             "release_date": "2026-07-16",
-            "status": "Now Showing"
+            "status": "Now Showing",
+            "synopsis": "Deadpool breaks the fourth wall again with irreverent humor, wild cameos, and chaotic action.",
+            "tags": [
+                "comedy",
+                "action",
+                "funny",
+                "adult",
+                "light",
+                "english"
+            ]
         },
         {
             "movie_id": 13,
@@ -128,7 +234,17 @@
             "duration": 165,
             "rating": "UA",
             "release_date": "2026-12-18",
-            "status": "Now Showing"
+            "status": "Now Showing",
+            "synopsis": "Paul Atreides confronts the consequences of his rule across Arrakis in a sweeping sci-fi epic.",
+            "tags": [
+                "sci-fi",
+                "epic",
+                "space",
+                "imax",
+                "dolby",
+                "drama",
+                "english"
+            ]
         },
         {
             "movie_id": 14,
@@ -138,7 +254,17 @@
             "duration": 169,
             "rating": "UA",
             "release_date": "2026-12-20",
-            "status": "Now Showing"
+            "status": "Now Showing",
+            "synopsis": "Christopher Nolan's beloved space odyssey returns to the big screen exploring love, time, and survival.",
+            "tags": [
+                "sci-fi",
+                "space",
+                "drama",
+                "emotional",
+                "imax",
+                "classic",
+                "english"
+            ]
         },
         {
             "movie_id": 15,
@@ -148,7 +274,16 @@
             "duration": 152,
             "rating": "UA",
             "release_date": "2026-12-19",
-            "status": "Now Showing"
+            "status": "Now Showing",
+            "synopsis": "The Chanderi gang faces a brand-new paranormal twist blending sharp comedy and spine-chilling scares.",
+            "tags": [
+                "comedy",
+                "horror",
+                "funny",
+                "friends",
+                "light",
+                "hindi"
+            ]
         },
         {
             "movie_id": 16,
@@ -158,7 +293,16 @@
             "duration": 158,
             "rating": "UA",
             "release_date": "2026-12-15",
-            "status": "Now Showing"
+            "status": "Now Showing",
+            "synopsis": "An atmospheric prequel diving into ancient folklore, sacred forests, and fiery tribal conflict.",
+            "tags": [
+                "action",
+                "thriller",
+                "folklore",
+                "intense",
+                "kannada",
+                "dolby"
+            ]
         },
         {
             "movie_id": 17,
@@ -168,7 +312,15 @@
             "duration": 148,
             "rating": "UA",
             "release_date": "2027-01-22",
-            "status": "Coming Soon"
+            "status": "Coming Soon",
+            "synopsis": "Peter Parker starts a fresh chapter balancing street-level heroics with a new life in New York.",
+            "tags": [
+                "superhero",
+                "action",
+                "sci-fi",
+                "coming soon",
+                "english"
+            ]
         },
         {
             "movie_id": 18,
@@ -178,7 +330,16 @@
             "duration": 180,
             "rating": "UA",
             "release_date": "2027-02-12",
-            "status": "Coming Soon"
+            "status": "Coming Soon",
+            "synopsis": "Heroes from across the multiverse collide in the ultimate battle for reality itself.",
+            "tags": [
+                "superhero",
+                "action",
+                "sci-fi",
+                "multiverse",
+                "coming soon",
+                "english"
+            ]
         }
     ]
 }

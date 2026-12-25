@@ -4,73 +4,149 @@
             "theatre_id": 1,
             "theatre_name": "PVR Vegas",
             "city": "Delhi",
-            "address": "Vegas Mall, Dwarka"
+            "address": "Vegas Mall, Dwarka",
+            "amenities": [
+                "IMAX",
+                "Dolby Atmos",
+                "Recliner Lounge",
+                "Parking",
+                "Food Court"
+            ]
         },
         {
             "theatre_id": 2,
             "theatre_name": "PVR Logix",
             "city": "Noida",
-            "address": "Logix City Center"
+            "address": "Logix City Center",
+            "amenities": [
+                "4DX",
+                "Dolby Atmos",
+                "Parking",
+                "Wheelchair Access"
+            ]
         },
         {
             "theatre_id": 3,
             "theatre_name": "INOX DLF Mall",
             "city": "Noida",
-            "address": "DLF Mall of India"
+            "address": "DLF Mall of India",
+            "amenities": [
+                "IMAX",
+                "Laser Projection",
+                "Parking",
+                "Valet"
+            ]
         },
         {
             "theatre_id": 4,
             "theatre_name": "Cinepolis Gardens Galleria",
             "city": "Noida",
-            "address": "Gardens Galleria Mall"
+            "address": "Gardens Galleria Mall",
+            "amenities": [
+                "Dolby Atmos",
+                "Recliner Lounge",
+                "Food Court",
+                "Parking"
+            ]
         },
         {
             "theatre_id": 5,
             "theatre_name": "PVR ICON Phoenix Palladium",
             "city": "Mumbai",
-            "address": "Phoenix Palladium, Lower Parel"
+            "address": "Phoenix Palladium, Lower Parel",
+            "amenities": [
+                "IMAX",
+                "Dolby Atmos",
+                "Luxury Lounge",
+                "Valet",
+                "Gourmet Dining"
+            ]
         },
         {
             "theatre_id": 6,
             "theatre_name": "INOX Megaplex Mall of Asia",
             "city": "Bangalore",
-            "address": "Mall of Asia, Hebbal"
+            "address": "Mall of Asia, Hebbal",
+            "amenities": [
+                "IMAX",
+                "4DX",
+                "Dolby Atmos",
+                "Parking",
+                "Kids Zone"
+            ]
         },
         {
             "theatre_id": 7,
             "theatre_name": "Cinepolis Nexus Hyderabad",
             "city": "Hyderabad",
-            "address": "Nexus Hyderabad Mall, Kukatpally"
+            "address": "Nexus Hyderabad Mall, Kukatpally",
+            "amenities": [
+                "Dolby Atmos",
+                "4DX",
+                "Parking",
+                "Food Court"
+            ]
         },
         {
             "theatre_id": 8,
             "theatre_name": "PVR Director's Cut Ambience",
             "city": "Gurugram",
-            "address": "Ambience Mall, NH-8"
+            "address": "Ambience Mall, NH-8",
+            "amenities": [
+                "Director's Cut",
+                "Recliner Lounge",
+                "Dolby Atmos",
+                "Valet",
+                "Gourmet Dining"
+            ]
         },
         {
             "theatre_id": 9,
             "theatre_name": "INOX South City Mall",
             "city": "Kolkata",
-            "address": "South City Mall, Prince Anwar Shah Rd"
+            "address": "South City Mall, Prince Anwar Shah Rd",
+            "amenities": [
+                "IMAX",
+                "Dolby Atmos",
+                "Parking",
+                "Food Court"
+            ]
         },
         {
             "theatre_id": 10,
             "theatre_name": "PVR Pavilion Mall",
             "city": "Pune",
-            "address": "The Pavilion, Senapati Bapat Rd"
+            "address": "The Pavilion, Senapati Bapat Rd",
+            "amenities": [
+                "Dolby Atmos",
+                "Laser Projection",
+                "Parking",
+                "Wheelchair Access"
+            ]
         },
         {
             "theatre_id": 11,
             "theatre_name": "PVR World Trade Park",
             "city": "Jaipur",
-            "address": "World Trade Park, Malviya Nagar"
+            "address": "World Trade Park, Malviya Nagar",
+            "amenities": [
+                "Dolby Atmos",
+                "4DX",
+                "Parking",
+                "Food Court"
+            ]
         },
         {
             "theatre_id": 12,
             "theatre_name": "SPI Luxe Cinemas",
             "city": "Chennai",
-            "address": "Phoenix Marketcity, Velachery"
+            "address": "Phoenix Marketcity, Velachery",
+            "amenities": [
+                "IMAX",
+                "Dolby Atmos",
+                "Luxury Lounge",
+                "Parking"
+            ]
         }
     ]
 }
